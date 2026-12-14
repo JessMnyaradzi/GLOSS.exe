@@ -1,0 +1,16 @@
+
+# =====================================
+# GLOSS.exe — URL CONFIGURATION
+# =====================================
+
+RewriteEngine On
+RewriteBase /GLOSS.exe/
+
+# Redirect .html URLs to clean URLs
+RewriteCond %{THE_REQUEST} \s/+GLOSS\.exe/(.+?)\.html[\s?] [NC]
+RewriteRule ^(.+)\.html$ /GLOSS.exe/$1 [R=302,L,NE]
+
+# Load matching HTML files internally
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+?)/?$ $1.html [L]

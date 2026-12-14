@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GLOSS.exe | Admin Dashboard</title>
+
+    <link rel="stylesheet" href="/GLOSS.exe/admin.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+
+<body>
+
+    <!-- ADMIN LOGIN -->
+
+    <section class="login-container" id="loginContainer">
+
+        <div class="login-card">
+
+            <h1>GLOSS.exe</h1>
+            <p>NAIL STUDIO · ADMIN ACCESS</p>
+
+            <h2>Welcome Back</h2>
+            <p>Sign in to manage your appointments.</p>
+
+            <form id="loginForm">
+
+                <label for="adminEmail">Email Address</label>
+                <input
+                    type="email"
+                    id="adminEmail"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="adminPassword">Password</label>
+                <input
+                    type="password"
+                    id="adminPassword"
+                    placeholder="Enter your password"
+                    required
+                >
+
+                <button type="submit">Sign In</button>
+
+                <p id="loginMessage"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- ADMIN DASHBOARD -->
+
+    <div class="dashboard" id="dashboard" hidden>
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <h2>GLOSS.exe</h2>
+            <p class="subtitle">NAIL STUDIO · ADMIN</p>
+
+            <nav>
+
+                <a href="#overview" class="nav-link active">
+                    Overview
+                </a>
+
+                <a href="#appointments" class="nav-link">
+                    Appointments
+                </a>
+
+                <a href="#clients" class="nav-link">
+                    Clients
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <p>Admin Panel</p>
+
+                <button id="logoutBtn">Log Out</button>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main-content">
+
+            <!-- OVERVIEW -->
+
+            <section id="overview" class="page-section active">
+
+                <header>
+
+                    <div>
+                        <p class="welcome">WELCOME BACK</p>
+                        <h1>Dashboard</h1>
+                    </div>
+
+                    <div class="admin-profile">G</div>
+
+                </header>
+
+
+                <!-- STATISTICS -->
+
+                <section class="stats">
+
+                    <div class="stat-card">
+                        <p>Total Bookings</p>
+                        <h2 id="totalBookings">0</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <p>Pending</p>
+                        <h2 id="pendingBookings">0</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <p>Confirmed</p>
+                        <h2 id="confirmedBookings">0</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <p>Completed</p>
+                        <h2 id="completedBookings">0</h2>
+                    </div>
+
+                </section>
+
+            </section>
+
+
+            <!-- APPOINTMENTS -->
+
+            <section class="appointments page-section" id="appointments">
+
+                <div class="section-heading">
+
+                    <div>
+                        <p class="welcome">BOOKING MANAGEMENT</p>
+                        <h2>Appointments</h2>
+                        <p>View and manage customer appointments.</p>
+                    </div>
+
+                </div>
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Client</th>
+                                <th>Service</th>
+                                <th>Date</th>
+                                <th>Time</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="bookingTable">
+
+                            <tr>
+                                <td colspan="6">
+                                    Loading appointments...
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+
+            <!-- CLIENTS -->
+
+            <section class="appointments page-section" id="clients">
+
+                <div class="section-heading">
+
+                    <div>
+                        <p class="welcome">CUSTOMER MANAGEMENT</p>
+                        <h2>Our Clients</h2>
+                        <p>Your GLOSS.exe customer directory.</p>
+                    </div>
+
+                </div>
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Client Name</th>
+                                <th>Phone Number</th>
+                                <th>Total Bookings</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="clientsTable">
+
+                            <tr>
+                                <td colspan="3">
+                                    Loading clients...
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <script src="/GLOSS.exe/admin.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book Now | GLOSS.exe</title>
+
+    <link rel="stylesheet" href="/GLOSS.exe/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <a href="/GLOSS.exe/" class="logo">
+                GLOSS.exe
+                <span>NAIL STUDIO · EST. BY JESS</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="/GLOSS.exe/">Home</a>
+                <a href="/GLOSS.exe/services">Services</a>
+                <a href="/GLOSS.exe/gallery">Gallery</a>
+                <a href="/GLOSS.exe/about">About</a>
+                <a href="/GLOSS.exe/booking">Book Now</a>
+                <a href="/GLOSS.exe/contact">Contact</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main class="booking-page">
+
+        <section class="page-heading">
+            <p class="eyebrow">YOUR NEXT SET STARTS HERE</p>
+            <h1>Book an Appointment</h1>
+            <p>Tell us what you're looking for, and let's get you booked.</p>
+        </section>
+
+        <section class="booking-container">
+
+            <form id="bookingForm">
+
+                <div class="form-group">
+                    <label for="clientName">Full Name</label>
+                    <input
+                        type="text"
+                        id="clientName"
+                        placeholder="Enter your name"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="clientPhone">Phone Number</label>
+                    <input
+                        type="tel"
+                        id="clientPhone"
+                        placeholder="Enter your phone number"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="service">Select a Service</label>
+                    <select id="service" required>
+                        <option value="">Choose a service</option>
+                        <option>Acrylic Extensions</option>
+                        <option>Polygel Extensions</option>
+                        <option>Refill</option>
+                        <option>Plain Gel Toes</option>
+                        <option>Designed Gel Toes</option>
+                        <option>Acrylic Toes</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="appointmentDate">Preferred Date</label>
+                        <input
+                            type="date"
+                            id="appointmentDate"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="appointmentTime">Preferred Time</label>
+                        <input
+                            type="time"
+                            id="appointmentTime"
+                            required>
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+                    <label for="designNotes">Design Notes</label>
+                    <textarea
+                        id="designNotes"
+                        rows="4"
+                        placeholder="Describe your preferred nail design (optional)"></textarea>
+                </div>
+
+                <button type="submit" class="booking-button">
+                    SUBMIT BOOKING REQUEST
+                </button>
+
+                <p class="booking-disclaimer">
+                    Submitting a request does not guarantee an appointment.
+                    Your booking will be confirmed separately.
+                </p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 GLOSS.exe. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="/GLOSS.exe/supabase.js"></script>
+    <script src="/GLOSS.exe/script.js"></script>
+
+</body>
+</html>
