@@ -1,0 +1,13 @@
+
+# GLOSS.exe — Netlify URL compatibility
+
+/GLOSS.exe/          /index.html       200
+/GLOSS.exe/services  /services.html    200
+/GLOSS.exe/gallery   /gallery.html     200
+/GLOSS.exe/about     /about.html       200
+/GLOSS.exe/booking   /booking.html     200
+/GLOSS.exe/contact   /contact.html     200
+/GLOSS.exe/admin     /admin.html       200
+
+# Load CSS, JavaScript, logos and other assets
+/GLOSS.exe/*         /:splat           200
